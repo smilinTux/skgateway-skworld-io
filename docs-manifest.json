@@ -2,7 +2,7 @@
   "repo": "smilinTux/skgateway",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/skgateway --out docs-manifest.json",
   "docs": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "name": "DEPLOYING.md",
-      "title": "Deploying SKGateway"
+      "title": "DEPLOYING"
     },
     {
       "name": "DEVELOPER.md",
@@ -51,19 +51,19 @@
     },
     {
       "name": "INTEGRATIONS.md",
-      "title": "SKGateway - Writing an Integration Adapter"
+      "title": "INTEGRATIONS"
     },
     {
       "name": "POLICIES.md",
-      "title": "SKGateway - Policy Writing Guide"
+      "title": "POLICIES"
     },
     {
       "name": "PUBLIC-SURFACE.md",
-      "title": "Public documentation surface"
+      "title": "PUBLIC SURFACE"
     },
     {
       "name": "RUNBOOK.md",
-      "title": "SKGateway Operations Runbook"
+      "title": "RUNBOOK"
     },
     {
       "name": "SIEM.md",
@@ -75,7 +75,7 @@
     },
     {
       "name": "service-discovery.md",
-      "title": "Shared service discovery"
+      "title": "Service Discovery"
     }
   ]
 }
